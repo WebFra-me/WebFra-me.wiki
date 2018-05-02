@@ -12,7 +12,7 @@
 * We do this through a web application operating system
 * we embed an IDE and back and front end management system
 * we have a marketplace of applications
-* we bake popular libraries and frameworks into each application, while allowing for easy additions and customizations.
+* we bake popular libraries and frameworks into each application, while allowing for easy additions and customization.
 * we offer the ability to market, sell, and use applications from one place.
 
 ## 2. Customer segments
@@ -40,7 +40,7 @@
 * GitHub
 * Graphic Designer
 * Documentation Writer
-* PHP Programer
+* PHP Programmer
 * Marketer
 
 ## 7. Key Partners
