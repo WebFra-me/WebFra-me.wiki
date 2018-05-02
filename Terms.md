@@ -20,4 +20,4 @@ Themes offer CSS controls over HUDs and Mobile HUDs. In other words it allows co
 Web Themes control the aesthetics for the front facing website associated with your WebDesk installation. 
 
 ## Web Plugins
-Web Plugins offer added functionality to the 
+Web Plugins offer added functionality to the front facing website associated with your WebDesk installation. 
