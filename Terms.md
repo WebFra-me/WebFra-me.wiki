@@ -9,11 +9,11 @@ Applets are small programs mostly written in JavaScript that are always open on 
 Games are special type of application that is saved in a separate directory and load up in an arcade application as opposed to independently. 
 
 ## HUDs
-HUDs control the aesthetics and perceived functionality for the login protected area of your WebDesk installation. 
+HUDs control the aesthetics and perceived functionality for the login protected area of your WebDesk installation. The HUD sits between the desktop.php page and the applications and its primary function is to allow users to navigate between applications and other functionalities. 
 * HUDs are restricted to only using JQuery, JQuery UI, TinyMCE, and glyphicons_free plugins.
 
 ## Mobile HUDs
-Mobile HUDs are the exact same thing as HUDs (explained above) and are available as a second option when logging in. Mobile HUDs primarily exist to offer a better experience for those using a mobile device, but they are not limited to that purpose. 
+Mobile HUDs are the exact same thing as HUDs (explained above) and are available as a second option when logging in. The HUD sits between the desktop.php page and the applications and its primary function is to allow users to navigate between applications and other functionalities. Mobile HUDs primarily exist to offer a better experience for those using a mobile device, but they are not limited to that purpose. 
 * Mobile HUDs are restricted to only using JQuery, JQuery UI, TinyMCE, and glyphicons_free plugins.
 
 ## Themes
