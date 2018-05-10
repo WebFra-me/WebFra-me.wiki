@@ -1,6 +1,6 @@
 ## Overview
-* Our mission is to allow everyone to control, create, use, and share their data easily and safely
-* Our vision is to create software that protects users privacy and data while allowing them to use and create applications that can be used anywhere from the device of their choosing.
+* Our vision is to allow everyone to control, create, use, and share their data easily and safely
+* Our mission is to create software that protects users privacy and data while allowing them to use and create applications that can be used anywhere from the device of their choosing.
 
 ## 1. Value Propositions
 * We offer and easy to use environment for discovering, creating, and marketing web applications.
