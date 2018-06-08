@@ -137,3 +137,4 @@ My name is Adam Telford. I got my degree in engineering and work for a non-profi
     • DIY programming -Totally free, little support, lots of work
     • Custom application vendor -Very expensive, lots of support, little work beyond explanation and approval – fixed price – or by the hour
     • Frameworks – free, speeds up the process but still for the most part DIY
+    * CDNs are simple for making websites but are not good for making web applications. 
