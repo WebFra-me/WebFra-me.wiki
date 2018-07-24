@@ -1,7 +1,12 @@
 ## Overview
-This page describes how to navigate around the default HUD that comes with your WebDesk installation. 
+This page describes how to navigate around the default HUD that comes with your WebDesk installation. The HUD is the shell that holds all of the applications in WebDesk. It is analogous to an operating system.
 
-## Tabs
+## Menu Bar
+The Menu Bar is located at the top of each window in WebDesk.
+
+## Task Bar
+
+
 ### Application Tab
 
 ### Web Tab
@@ -13,4 +18,3 @@ This page describes how to navigate around the default HUD that comes with your 
 ### Tasks Tab
 
 ### Apps Tab
-
